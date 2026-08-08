@@ -1,0 +1,4 @@
+Signal	Width	Description
+balance	32-bit	Current account balance
+transaction_success	1-bit	Indicates successful transaction
+insufficient_balance	1-bit	Indicates insufficient funds
